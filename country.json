@@ -1,0 +1,420 @@
+{
+  "name": "Palau",
+  "slug": "palau",
+  "iso2": "PW",
+  "accent": "#4AADD6",
+  "capital": "Ngerulmud",
+  "officialName": "Republic of Palau",
+  "tagline": "Ngerulmud desks for President Whipps and the ministries",
+  "population": "About 18,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "Palauan",
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names President Surangel Whipps Jr. and the Ngerulmud executive",
+    "Uses Palau's real ministries, including Health and Human Services and Public Infrastructure",
+    "Routes by state, from Koror and Airai to Peleliu and Angaur"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "justice",
+    "infrastructure",
+    "agriculture-environment"
+  ],
+  "nationalFocus": "State offices and the small set of ministries under President Whipps.",
+  "geo": {
+    "levels": [
+      "State",
+      "Hamlet",
+      "Area"
+    ],
+    "regions": [
+      {
+        "name": "Koror",
+        "districts": [
+          {
+            "name": "Koror",
+            "areas": [
+              "Medalaii",
+              "Ngerbeched"
+            ]
+          },
+          {
+            "name": "Ngermid",
+            "areas": [
+              "Ngermid",
+              "Ngerkeseuaol"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Airai",
+        "districts": [
+          {
+            "name": "Airai",
+            "areas": [
+              "Ngetkib",
+              "Ochelochel"
+            ]
+          },
+          {
+            "name": "Ngeruluobel",
+            "areas": [
+              "Ngeruluobel",
+              "Ngerusar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Peleliu",
+        "districts": [
+          {
+            "name": "Peleliu",
+            "areas": [
+              "Kloulklubed",
+              "Imelechol"
+            ]
+          },
+          {
+            "name": "Ngerdelolk",
+            "areas": [
+              "Ngerdelolk",
+              "Ngesias"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Angaur",
+        "districts": [
+          {
+            "name": "Angaur",
+            "areas": [
+              "Ngerbelau",
+              "Roos"
+            ]
+          },
+          {
+            "name": "Ngerbelau",
+            "areas": [
+              "Ngerbelau village",
+              "Harbour"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic in free association with the United States. The President is head of state and head of government and appoints the ministers.",
+  "executive": "President Surangel Whipps Jr. leads the executive from Ngerulmud. Checked 2 December 2026.",
+  "repoDescription": "Palau citizen desk for President Surangel Whipps Jr. and the ministries in Ngerulmud, including Health and Human Services, Education, and Finance.",
+  "sources": [
+    "https://www.palaugov.pw/",
+    "https://en.wikipedia.org/wiki/Politics_of_Palau"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Human Services",
+      "icon": "Stethoscope",
+      "description": "The ministry for Belau National Hospital and the public-health and human-services programmes run from there.",
+      "services": [
+        {
+          "name": "Hospital outpatient booking",
+          "description": "Book a public outpatient visit at Belau National Hospital."
+        },
+        {
+          "name": "Public-health card",
+          "description": "Ask for the public-health card used for child checks and chronic care."
+        },
+        {
+          "name": "Off-island referral paper",
+          "description": "Request the paperwork used when care must be arranged off-island."
+        }
+      ],
+      "commonIssues": [
+        "File still under an old state of residence",
+        "Card not accepted at the hospital counter",
+        "Referral waiting on a missing passport detail"
+      ],
+      "documentTips": [
+        "Bring a photo identity document and the previous clinic card.",
+        "Bring the birth record if the card is for a child."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Book a visit at Belau National Hospital",
+          "steps": [
+            {
+              "title": "Name your state",
+              "body": "Koror and Airai are recorded differently even though the hospital is national."
+            },
+            {
+              "title": "Bring identity",
+              "body": "A verbal history is not written onto a new card without it."
+            },
+            {
+              "title": "Bring the hospital note",
+              "body": "Do not book travel on an unsigned referral."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs public schools and training programmes across Palau's states.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record an employer or another country has asked to see."
+        },
+        {
+          "name": "Training-course enrolment",
+          "description": "Enrol an adult in a ministry training course."
+        }
+      ],
+      "commonIssues": [
+        "School says the student is recorded in another state",
+        "Record uses an old spelling",
+        "Course asks for a school record the family cannot find"
+      ],
+      "documentTips": [
+        "The birth record and the parent's identity are required.",
+        "Ask the ministry to follow the birth record."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Name the state",
+              "body": "Koror and Peleliu do not share one roll."
+            },
+            {
+              "title": "Match the birth record",
+              "body": "Two spellings cause the extract to be questioned."
+            },
+            {
+              "title": "Get the extract",
+              "body": "The course file cites it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance handles the national treasury, revenue and the receipts other offices ask residents to show.",
+      "services": [
+        {
+          "name": "Revenue-receipt copy",
+          "description": "Ask for a copy of a government receipt already paid."
+        },
+        {
+          "name": "Business-tax question",
+          "description": "Ask which finance counter a small business in Koror should use."
+        },
+        {
+          "name": "Social-security contribution query",
+          "description": "Ask why a social-security contribution is missing."
+        }
+      ],
+      "commonIssues": [
+        "Copy requested without the month",
+        "Question sent with no business licence number",
+        "Contribution posted under a previous name"
+      ],
+      "documentTips": [
+        "Give the payer, the amount and the month.",
+        "Quote the licence if one has been issued."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Reprint a treasury receipt",
+          "steps": [
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            },
+            {
+              "title": "Quote the licence",
+              "body": "A shop nickname is not the taxpayer."
+            },
+            {
+              "title": "Quote the quarter",
+              "body": "A whole career is not reviewed in one visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "The Ministry of Justice covers the attorney general's side, public safety clearances and court-paper questions.",
+      "services": [
+        {
+          "name": "Police-clearance request",
+          "description": "Request a police clearance for work or travel."
+        },
+        {
+          "name": "Court-filing enquiry",
+          "description": "Check whether a court paper has been lodged."
+        },
+        {
+          "name": "Lost-document report",
+          "description": "File a lost-document report before another ministry will replace a paper."
+        }
+      ],
+      "commonIssues": [
+        "Clearance delayed because prints were not taken",
+        "Filing rejected for want of a local address",
+        "Report missing the date and the document type"
+      ],
+      "documentTips": [
+        "The passport and a stated purpose are required.",
+        "Give the state and the hamlet."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a police clearance",
+          "steps": [
+            {
+              "title": "State the purpose",
+              "body": "A clearance for one purpose is not reused for another."
+            },
+            {
+              "title": "Give the hamlet",
+              "body": "A national address of 'Koror' may not be specific enough."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Public Infrastructure and Industries",
+      "icon": "Zap",
+      "description": "The ministry for public works, utilities and the industry papers that sit with infrastructure rather than with finance.",
+      "services": [
+        {
+          "name": "Utilities connection",
+          "description": "Ask for a power or water connection on a dwelling."
+        },
+        {
+          "name": "Public-works fault",
+          "description": "Report a failed public work in a state."
+        },
+        {
+          "name": "Business-activity permit",
+          "description": "Ask whether a small industrial activity needs a permit from this ministry."
+        }
+      ],
+      "commonIssues": [
+        "Quote uses an old dwelling description",
+        "Report has no location",
+        "Request missing the site description"
+      ],
+      "documentTips": [
+        "Name the state and the hamlet.",
+        "Describe the hamlet and the nearest public building."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a utilities connection",
+          "steps": [
+            {
+              "title": "Name the hamlet",
+              "body": "Koror hamlets are not interchangeable."
+            },
+            {
+              "title": "Describe the place",
+              "body": "A state name alone will not dispatch a crew."
+            },
+            {
+              "title": "Describe the site",
+              "body": "A verbal plan is not a permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-environment",
+      "name": "Ministry of Agriculture, Fisheries, and the Environment",
+      "icon": "Fish",
+      "description": "The ministry for farms, inshore fisheries and environmental management on Palau's states.",
+      "services": [
+        {
+          "name": "Home-farm support",
+          "description": "Ask whether a household farm qualifies for agriculture support then open."
+        },
+        {
+          "name": "Fishing-licence question",
+          "description": "Ask what licence a small local boat needs."
+        },
+        {
+          "name": "Environmental note",
+          "description": "Ask whether shoreline or piggery work needs an environmental note."
+        }
+      ],
+      "commonIssues": [
+        "Plot not in the named state",
+        "Licence expired",
+        "Request sent without a sketch"
+      ],
+      "documentTips": [
+        "Name the state and the crop.",
+        "Name the boat and the state it works from."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a small-boat fishing licence",
+          "steps": [
+            {
+              "title": "Name the state",
+              "body": "A Koror household farm is not an Airai file."
+            },
+            {
+              "title": "Name the boat",
+              "body": "A reef name is not a licence."
+            },
+            {
+              "title": "Wait for the written note",
+              "body": "Do not start shoreline work on a verbal answer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
